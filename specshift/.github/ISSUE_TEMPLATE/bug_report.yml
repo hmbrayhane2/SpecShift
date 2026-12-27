@@ -1,0 +1,25 @@
+name: Bug report
+description: Wrong numbers, errors or unexpected behaviour
+labels: [bug]
+body:
+  - type: textarea
+    id: example
+    attributes:
+      label: Reproducible example
+      description: Smallest code that shows the problem. Use synthetic data; no confidential data.
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: behaviour
+    attributes:
+      label: Expected and actual behaviour
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: SpecShift, Python, statsmodels, pandas, operating system
+    validations:
+      required: true

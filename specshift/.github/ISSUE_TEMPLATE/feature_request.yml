@@ -1,0 +1,17 @@
+name: Feature or method proposal
+description: Suggest a variation type, diagnostic or output
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Research problem
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Proposed method and reference
+      description: Define the quantity computed and cite a source if one exists.
+    validations:
+      required: true

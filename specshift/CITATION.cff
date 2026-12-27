@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use SpecShift in research, please cite it using this metadata."
+title: "SpecShift: one-decision-at-a-time sensitivity audits for OLS regression"
+type: software
+version: 0.1.0
+date-released: 2026-12-27
+license: MIT
+authors:
+  - name: "Hadj Mohamed Bouhafs Rayhane"
+url: "https://github.com/hmbrayhane2/SpecShift"

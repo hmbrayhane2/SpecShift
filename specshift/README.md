@@ -3,8 +3,7 @@
 Audit how much an OLS estimate depends on individual analytical choices, changing **one
 decision at a time** against a declared baseline.
 
-Distribution name: `specshift-audit`. Import name: `specshift`. (The name `specshift` on PyPI
-belongs to an unrelated API-contract tool; do not install both in one environment.)
+Distribution name: `specshift-audit`. Import name: `specshift`. 
 
 ## The research problem
 
